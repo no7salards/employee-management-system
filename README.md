@@ -1,18 +1,43 @@
 # Employee Management System (SQL Server)
 
-A database for storing employees, departments and salary records, used by a Windows Forms app.
+The SQL Server database behind my Employee Management System, a Windows Forms app built with C#.
+It stores [employee records, departments and salaries, change this to match yours].
 
-## What is inside
-- schema.sql: creates the tables
-- sample-data.sql: example data (all made up)
-- queries.sql: useful queries (search employees, total by department)
+## What is in this repository
+
+- `employee-system.sql`: one script that creates all the tables and adds sample data.
 
 ## Tables
-- Employees, Departments, Salaries (add yours)
 
-## How to run
-1. Open SQL Server Management Studio.
-2. Run schema.sql, then sample-data.sql, then queries.sql.
+| Table | What it stores |
+|---|---|
+| Employees | [name, job title, hire date, ...] |
+| Departments | [department names] |
+| [Your other table] | [what it stores] |
 
-## Screenshots
-(add a database diagram picture here)
+## How to run it
+
+1. Open SQL Server Management Studio (SSMS).
+2. Create an empty database named `[YourDatabaseName]`.
+3. Open `employee-system.sql` (File, then Open, then File).
+4. Make sure `[YourDatabaseName]` is the selected database, then click **Execute**.
+
+## Example queries
+
+```sql
+-- All employees in a department
+SELECT * FROM Employees WHERE DepartmentId = 1;
+
+-- Number of employees in each department
+SELECT DepartmentId, COUNT(*) AS Total
+FROM Employees
+GROUP BY DepartmentId;
+```
+
+## Notes
+
+All data in this repository is made up and used for demonstration only.
+
+## Built with
+
+SQL Server, SQL Server Management Studio
