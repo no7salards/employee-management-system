@@ -18,9 +18,9 @@ It stores [employee records, departments and salaries, change this to match your
 ## How to run it
 
 1. Open SQL Server Management Studio (SSMS).
-2. Create an empty database named `[YourDatabaseName]`.
+2. Create an empty database named `EmployeeDB`.
 3. Open `employee-system.sql` (File, then Open, then File).
-4. Make sure `[YourDatabaseName]` is the selected database, then click **Execute**.
+4. Make sure `EmployeeDB` is the selected database, then click **Execute**.
 
 ## Example queries
 
